@@ -1,0 +1,479 @@
+[
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-01-03 01:00:00\nMA crossover: fast crossed above slow (fast=89710.31, slow=88784.09)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-01-07 00:00:00\nMA crossover: fast crossed below slow (fast=93191.79, slow=93256.93)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-01-07 01:00:00\nTrade closed. Price: 92435.35"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-01-09 16:00:00\nMA crossover: fast crossed above slow (fast=90876.11, slow=90839.13)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-01-09 20:00:00\nMA crossover: fast crossed below slow (fast=90775.26, slow=90801.33)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-01-09 21:00:00\nTrade closed. Price: 90541.97"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-01-10 10:00:00\nMA crossover: fast crossed above slow (fast=90729.89, slow=90719.98)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-01-10 11:00:00\nMA crossover: fast crossed below slow (fast=90707.26, slow=90734.26)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-01-10 12:00:00\nTrade closed. Price: 90733.71"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-01-11 09:00:00\nMA crossover: fast crossed above slow (fast=90648.12, slow=90644.04)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-01-11 10:00:00\nMA crossover: fast crossed below slow (fast=90655.41, slow=90658.11)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-01-11 11:00:00\nTrade closed. Price: 90754.99"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-01-11 13:00:00\nMA crossover: fast crossed above slow (fast=90688.17, slow=90683.21)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-01-16 04:00:00\nMA crossover: fast crossed below slow (fast=96062.35, slow=96114.46)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-01-16 05:00:00\nTrade closed. Price: 95660.37"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-01-22 10:00:00\nMA crossover: fast crossed above slow (fast=89712.64, slow=89696.22)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-01-23 07:00:00\nMA crossover: fast crossed below slow (fast=89535.93, slow=89546.78)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-01-23 08:00:00\nTrade closed. Price: 89221.46"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-01-24 05:00:00\nMA crossover: fast crossed above slow (fast=89652.21, slow=89639.03)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-01-24 18:00:00\nMA crossover: fast crossed below slow (fast=89557.84, slow=89573.09)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-01-24 19:00:00\nTrade closed. Price: 89331.36"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-01-27 02:00:00\nMA crossover: fast crossed above slow (fast=88030.62, slow=88027.48)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-01-29 10:00:00\nMA crossover: fast crossed below slow (fast=88812.59, slow=88863.57)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-01-29 11:00:00\nTrade closed. Price: 87846.50"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-02-03 00:00:00\nMA crossover: fast crossed above slow (fast=77958.30, slow=77934.99)"
+  },
+  {
+    "text": "\u26a0\ufe0f *Drawdown Breach* \u2014 2026-02-03 18:00:00\nDrawdown breached: -11.6% below peak."
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-02-03 20:00:00\nMA crossover: fast crossed below slow (fast=77563.97, slow=77586.73)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-02-03 21:00:00\nTrade closed. Price: 76239.43"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-02-07 01:00:00\nMA crossover: fast crossed above slow (fast=68388.59, slow=68171.77)"
+  },
+  {
+    "text": "\u26a0\ufe0f *Drawdown Breach* \u2014 2026-02-07 07:00:00\nDrawdown breached: -10.7% below peak."
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-02-09 18:00:00\nMA crossover: fast crossed below slow (fast=70057.09, slow=70105.63)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-02-09 19:00:00\nTrade closed. Price: 70957.01"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-02-13 18:00:00\nMA crossover: fast crossed above slow (fast=67133.02, slow=67091.31)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-02-15 23:00:00\nMA crossover: fast crossed below slow (fast=69465.96, slow=69496.79)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-02-16 00:00:00\nTrade closed. Price: 68845.81"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-02-20 08:00:00\nMA crossover: fast crossed above slow (fast=67059.29, slow=67030.71)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-02-22 15:00:00\nMA crossover: fast crossed below slow (fast=67983.08, slow=67993.27)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-02-22 16:00:00\nTrade closed. Price: 67632.76"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-02-25 09:00:00\nMA crossover: fast crossed above slow (fast=64711.60, slow=64579.40)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-02-27 07:00:00\nMA crossover: fast crossed below slow (fast=67486.47, slow=67541.55)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-02-27 08:00:00\nTrade closed. Price: 67926.24"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-03-01 05:00:00\nMA crossover: fast crossed above slow (fast=66035.88, slow=65943.02)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-03-02 11:00:00\nMA crossover: fast crossed below slow (fast=66173.39, slow=66221.60)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-03-02 12:00:00\nTrade closed. Price: 65963.43"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-03-02 16:00:00\nMA crossover: fast crossed above slow (fast=66545.65, slow=66536.11)"
+  },
+  {
+    "text": "\u26a0\ufe0f *Drawdown Breach* \u2014 2026-03-03 09:00:00\nDrawdown breached: -10.3% below peak."
+  },
+  {
+    "text": "\u26a0\ufe0f *Drawdown Breach* \u2014 2026-03-03 14:00:00\nDrawdown breached: -10.4% below peak."
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-03-06 04:00:00\nMA crossover: fast crossed below slow (fast=71605.27, slow=71693.05)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-03-06 05:00:00\nTrade closed. Price: 70436.19"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-03-09 14:00:00\nMA crossover: fast crossed above slow (fast=67371.22, slow=67360.65)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-03-11 16:00:00\nMA crossover: fast crossed below slow (fast=69849.15, slow=69860.29)"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-03-11 17:00:00\nMA crossover: fast crossed above slow (fast=69900.30, slow=69898.73)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-03-11 17:00:00\nTrade closed. Price: 70785.99"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-03-11 20:00:00\nMA crossover: fast crossed below slow (fast=70009.27, slow=70018.28)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-03-11 21:00:00\nTrade closed. Price: 70741.26"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-03-12 23:00:00\nMA crossover: fast crossed above slow (fast=70058.21, slow=70023.41)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-03-14 10:00:00\nMA crossover: fast crossed below slow (fast=70972.67, slow=71023.46)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-03-14 11:00:00\nTrade closed. Price: 70751.42"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-03-15 12:00:00\nMA crossover: fast crossed above slow (fast=71252.40, slow=71190.16)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-03-18 11:00:00\nMA crossover: fast crossed below slow (fast=74154.85, slow=74157.82)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-03-18 12:00:00\nTrade closed. Price: 72361.24"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-03-20 22:00:00\nMA crossover: fast crossed above slow (fast=70356.75, slow=70353.99)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-03-22 00:00:00\nMA crossover: fast crossed below slow (fast=70389.25, slow=70390.90)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-03-22 01:00:00\nTrade closed. Price: 68962.40"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-03-23 18:00:00\nMA crossover: fast crossed above slow (fast=69272.66, slow=69156.00)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-03-25 07:00:00\nMA crossover: fast crossed below slow (fast=70319.67, slow=70362.04)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-03-25 08:00:00\nTrade closed. Price: 71248.39"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-03-25 13:00:00\nMA crossover: fast crossed above slow (fast=70797.47, slow=70710.49)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-03-26 11:00:00\nMA crossover: fast crossed below slow (fast=70613.37, slow=70644.60)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-03-26 12:00:00\nTrade closed. Price: 69436.42"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-03-29 05:00:00\nMA crossover: fast crossed above slow (fast=66710.22, slow=66675.77)"
+  },
+  {
+    "text": "\u26a0\ufe0f *Drawdown Breach* \u2014 2026-03-29 22:00:00\nDrawdown breached: -10.5% below peak."
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-03-30 00:00:00\nMA crossover: fast crossed below slow (fast=66526.91, slow=66551.45)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-03-30 01:00:00\nTrade closed. Price: 66653.74"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-03-30 05:00:00\nMA crossover: fast crossed above slow (fast=66652.80, slow=66646.38)"
+  },
+  {
+    "text": "\u26a0\ufe0f *Drawdown Breach* \u2014 2026-03-30 06:00:00\nDrawdown breached: -10.1% below peak."
+  },
+  {
+    "text": "\u26a0\ufe0f *Drawdown Breach* \u2014 2026-03-30 16:00:00\nDrawdown breached: -10.1% below peak."
+  },
+  {
+    "text": "\u26a0\ufe0f *Drawdown Breach* \u2014 2026-03-31 07:00:00\nDrawdown breached: -10.1% below peak."
+  },
+  {
+    "text": "\u26a0\ufe0f *Drawdown Breach* \u2014 2026-04-02 01:00:00\nDrawdown breached: -10.1% below peak."
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-04-02 08:00:00\nMA crossover: fast crossed below slow (fast=67706.26, slow=67762.50)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-04-02 09:00:00\nTrade closed. Price: 66469.60"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-04-04 00:00:00\nMA crossover: fast crossed above slow (fast=66871.09, slow=66834.29)"
+  },
+  {
+    "text": "\u26a0\ufe0f *Drawdown Breach* \u2014 2026-04-07 14:00:00\nDrawdown breached: -10.0% below peak."
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-04-07 15:00:00\nMA crossover: fast crossed below slow (fast=68683.22, slow=68765.05)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-04-07 16:00:00\nTrade closed. Price: 68229.99"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-04-08 02:00:00\nMA crossover: fast crossed above slow (fast=69378.74, slow=69292.52)"
+  },
+  {
+    "text": "\u26a0\ufe0f *Drawdown Breach* \u2014 2026-04-08 14:00:00\nDrawdown breached: -10.2% below peak."
+  },
+  {
+    "text": "\u26a0\ufe0f *Drawdown Breach* \u2014 2026-04-09 00:00:00\nDrawdown breached: -10.3% below peak."
+  },
+  {
+    "text": "\u26a0\ufe0f *Drawdown Breach* \u2014 2026-04-09 03:00:00\nDrawdown breached: -10.1% below peak."
+  },
+  {
+    "text": "\u26a0\ufe0f *Drawdown Breach* \u2014 2026-04-09 13:00:00\nDrawdown breached: -10.3% below peak."
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-04-12 07:00:00\nMA crossover: fast crossed below slow (fast=72612.57, slow=72634.85)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-04-12 08:00:00\nTrade closed. Price: 71629.21"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-04-13 22:00:00\nMA crossover: fast crossed above slow (fast=71789.76, slow=71640.42)"
+  },
+  {
+    "text": "\u26a0\ufe0f *Drawdown Breach* \u2014 2026-04-15 06:00:00\nDrawdown breached: -10.1% below peak."
+  },
+  {
+    "text": "\u26a0\ufe0f *Drawdown Breach* \u2014 2026-04-15 10:00:00\nDrawdown breached: -10.2% below peak."
+  },
+  {
+    "text": "\u26a0\ufe0f *Drawdown Breach* \u2014 2026-04-15 15:00:00\nDrawdown breached: -10.2% below peak."
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-04-15 17:00:00\nMA crossover: fast crossed below slow (fast=74129.33, slow=74148.67)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-04-15 18:00:00\nTrade closed. Price: 74390.29"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-04-16 03:00:00\nMA crossover: fast crossed above slow (fast=74429.91, slow=74428.21)"
+  },
+  {
+    "text": "\u26a0\ufe0f *Drawdown Breach* \u2014 2026-04-16 07:00:00\nDrawdown breached: -10.0% below peak."
+  },
+  {
+    "text": "\u26a0\ufe0f *Drawdown Breach* \u2014 2026-04-17 02:00:00\nDrawdown breached: -10.1% below peak."
+  },
+  {
+    "text": "\u26a0\ufe0f *Drawdown Breach* \u2014 2026-04-17 05:00:00\nDrawdown breached: -10.1% below peak."
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-04-18 23:00:00\nMA crossover: fast crossed below slow (fast=76241.92, slow=76255.19)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-04-19 00:00:00\nTrade closed. Price: 75693.01"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-04-20 21:00:00\nMA crossover: fast crossed above slow (fast=75250.52, slow=75248.67)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-04-23 21:00:00\nMA crossover: fast crossed below slow (fast=77875.66, slow=77884.63)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-04-23 22:00:00\nTrade closed. Price: 78235.30"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-04-26 12:00:00\nMA crossover: fast crossed above slow (fast=77689.04, slow=77681.49)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-04-27 19:00:00\nMA crossover: fast crossed below slow (fast=77866.96, slow=77880.45)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-04-27 20:00:00\nTrade closed. Price: 76960.43"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-04-29 13:00:00\nMA crossover: fast crossed above slow (fast=76852.81, slow=76821.52)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-04-29 23:00:00\nMA crossover: fast crossed below slow (fast=76567.28, slow=76582.20)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-04-30 00:00:00\nTrade closed. Price: 76248.74"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-05-01 04:00:00\nMA crossover: fast crossed above slow (fast=76409.55, slow=76394.32)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-05-07 08:00:00\nMA crossover: fast crossed below slow (fast=81347.41, slow=81383.06)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-05-07 09:00:00\nTrade closed. Price: 80929.00"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-05-09 08:00:00\nMA crossover: fast crossed above slow (fast=80197.07, slow=80163.58)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-05-12 14:00:00\nMA crossover: fast crossed below slow (fast=81180.43, slow=81202.68)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-05-12 15:00:00\nTrade closed. Price: 80336.01"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-05-14 21:00:00\nMA crossover: fast crossed above slow (fast=80330.71, slow=80289.41)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-05-15 20:00:00\nMA crossover: fast crossed below slow (fast=80109.69, slow=80190.78)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-05-15 21:00:00\nTrade closed. Price: 78973.50"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-05-20 08:00:00\nMA crossover: fast crossed above slow (fast=76893.34, slow=76892.27)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-05-22 03:00:00\nMA crossover: fast crossed below slow (fast=77490.51, slow=77499.45)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-05-22 04:00:00\nTrade closed. Price: 77655.42"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-05-24 07:00:00\nMA crossover: fast crossed above slow (fast=76295.91, slow=76194.18)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-05-26 11:00:00\nMA crossover: fast crossed below slow (fast=77078.37, slow=77083.96)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-05-26 12:00:00\nTrade closed. Price: 77132.50"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-05-29 23:00:00\nMA crossover: fast crossed above slow (fast=73567.28, slow=73563.97)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-06-01 01:00:00\nMA crossover: fast crossed below slow (fast=73771.26, slow=73802.82)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-06-01 02:00:00\nTrade closed. Price: 73790.00"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-06-07 08:00:00\nMA crossover: fast crossed above slow (fast=61216.20, slow=61211.40)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-06-09 15:00:00\nMA crossover: fast crossed below slow (fast=62827.20, slow=62907.98)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-06-09 16:00:00\nTrade closed. Price: 61390.51"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-06-11 06:00:00\nMA crossover: fast crossed above slow (fast=62030.60, slow=61994.69)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-06-16 22:00:00\nMA crossover: fast crossed below slow (fast=66097.09, slow=66108.44)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-06-16 23:00:00\nTrade closed. Price: 65675.01"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-06-20 06:00:00\nMA crossover: fast crossed above slow (fast=63275.51, slow=63244.35)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-06-23 08:00:00\nMA crossover: fast crossed below slow (fast=64104.00, slow=64135.60)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-06-23 09:00:00\nTrade closed. Price: 62386.00"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-06-27 08:00:00\nMA crossover: fast crossed above slow (fast=60090.70, slow=60034.94)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-06-28 14:00:00\nMA crossover: fast crossed below slow (fast=60176.72, slow=60218.41)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-06-28 15:00:00\nTrade closed. Price: 59890.00"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-06-29 21:00:00\nMA crossover: fast crossed above slow (fast=60020.79, slow=59977.90)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-06-30 12:00:00\nMA crossover: fast crossed below slow (fast=59788.51, slow=59802.58)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-06-30 13:00:00\nTrade closed. Price: 58737.18"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-07-01 20:00:00\nMA crossover: fast crossed above slow (fast=59321.68, slow=59293.84)"
+  },
+  {
+    "text": "\u26a0\ufe0f *Drawdown Breach* \u2014 2026-07-01 23:00:00\nDrawdown breached: -10.1% below peak."
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-07-05 21:00:00\nMA crossover: fast crossed below slow (fast=62776.86, slow=62783.88)"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-07-05 22:00:00\nMA crossover: fast crossed above slow (fast=62828.98, slow=62803.06)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-07-05 22:00:00\nTrade closed. Price: 63736.00"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-07-08 09:00:00\nMA crossover: fast crossed below slow (fast=63232.68, slow=63256.05)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-07-08 10:00:00\nTrade closed. Price: 62183.12"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-07-09 19:00:00\nMA crossover: fast crossed above slow (fast=62703.91, slow=62652.77)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-07-12 08:00:00\nMA crossover: fast crossed below slow (fast=64123.93, slow=64132.55)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-07-12 09:00:00\nTrade closed. Price: 63961.61"
+  },
+  {
+    "text": "\ud83d\udfe2 *Crossover Up* \u2014 2026-07-14 17:00:00\nMA crossover: fast crossed above slow (fast=63116.07, slow=63097.11)"
+  },
+  {
+    "text": "\ud83d\udd34 *Crossover Down* \u2014 2026-07-16 12:00:00\nMA crossover: fast crossed below slow (fast=64606.96, slow=64647.61)"
+  },
+  {
+    "text": "\ud83d\udcd8 *Trade Closed* \u2014 2026-07-16 13:00:00\nTrade closed. Price: 64376.00"
+  }
+]
